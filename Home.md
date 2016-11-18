@@ -1,4 +1,4 @@
-git config --global http.proxy http://proxy.mde.tw:3128
+<pre>git config --global http.proxy http://proxy.mde.tw:3128
 git config --global https.proxy http://proxy.mde.tw:3128
 git config --global user.email "40423216@gm.nfu.edu.tw"
-git config --global user.name "40423216"
+git config --global user.name "40423216"</pre>
