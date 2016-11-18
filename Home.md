@@ -1,1 +1,4 @@
-Welcome to the 2016fallcadp_hw wiki!
+git config --global http.proxy http://proxy.mde.tw:3128
+git config --global https.proxy http://proxy.mde.tw:3128
+git config --global user.email "40423216@gm.nfu.edu.tw"
+git config --global user.name "40423216"
